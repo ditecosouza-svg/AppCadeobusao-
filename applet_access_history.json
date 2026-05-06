@@ -1,0 +1,49 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-05-06T11:33:08.150780Z",
+    "firstAccessTime": "2026-05-05T10:22:31.348453Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "40dce3c2-ba81-4677-84c2-3e80b9f6e415"
+      }
+    },
+    "name": "Cadê o Busão - Bragança Paulista",
+    "description": "Consulte os horários dos ônibus de Bragança Paulista em tempo real. Linhas 216 (Barreiro), 217 (Campo Novo) e 202 (Biriça).",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-05-05T10:15:42.017053Z",
+    "firstAccessTime": "2026-05-05T10:12:11.564159Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "347803e9-b94c-44fa-acc7-39f38a78775c"
+      }
+    },
+    "name": "Cadê o Busão Bragança",
+    "description": "Horários de ônibus em tempo real para Bragança Paulista com clima e busca inteligente."
+  }, {
+    "lastAccessTime": "2026-05-05T08:42:29.055652Z",
+    "firstAccessTime": "2026-05-05T08:30:01.354435Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "c53d2900-41a7-47fe-872b-238ede77e67d"
+      }
+    },
+    "name": "Cadê o Busão - Bragança Paulista",
+    "description": "Horários de ônibus atualizados para Bragança Paulista com clima em tempo real e busca inteligente.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-05-05T08:27:25.712933Z",
+    "firstAccessTime": "2026-05-05T08:25:50.202825Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "c3e68a20-250a-46a9-8ed0-82826cdf6672"
+      }
+    },
+    "name": "Cadê o Busão Bragança",
+    "description": "Horários de ônibus de Bragança Paulista - SP com clima em tempo real e busca inteligente."
+  }]
+}
